@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hacker's Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body {
+      height: 100vh;
+      background: url('https://wallpaperaccess.com/full/2667703.jpg') no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .login-box {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 10px;
+      padding: 30px;
+      width: 300px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: white;
+    }
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background: #000;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .hidden {
+      display: none;
+    }
+    #welcome {
+      color: white;
+      font-size: 24px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box" id="loginForm">
+    <h2>Connexion Hacker's</h2>
+    <input type="email" placeholder="Email" id="email">
+    <input type="password" placeholder="Mot de passe" id="password">
+    <button onclick="login()">Se connecter</button>
+  </div>
+
+  <div class="hidden" id="welcome">
+    ✅ Connexion réussie. Bienvenue dans l'espace Hacker's !<br><br>
+    <small><i>Tu peux maintenant accéder à tous les outils secrets…</i></small>
+  </div>
+
+  <script>
+    function login() {
+      document.getElementById("loginForm").classList.add("hidden");
+      document.getElementById("welcome").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
